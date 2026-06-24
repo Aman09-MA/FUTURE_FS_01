@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO Meta Tags -->
+<title>Mohammad Aman | Java & Full Stack Developer</title>
+<meta name="description" content="Mohammad Aman — B.Tech CSBS student and aspiring Java & Full Stack Developer from Narsapur, Andhra Pradesh. Skilled in Java, React.js, Spring Boot, Node.js, and more.">
+<meta name="keywords" content="Mohammad Aman, Java Developer, Full Stack Developer, React.js, Spring Boot, Node.js, CSBS, Andhra Pradesh, Portfolio, Web Developer India">
+<meta name="author" content="Mohammad Aman">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://aman09-ma.github.io/">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aman09-ma.github.io/">
+<meta property="og:title" content="Mohammad Aman | Java & Full Stack Developer">
+<meta property="og:description" content="Aspiring Java & Full Stack Developer passionate about building real-world applications. Open to internships & opportunities.">
+<meta property="og:image" content="https://aman09-ma.github.io/og-image.png">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mohammad Aman | Java & Full Stack Developer">
+<meta name="twitter:description" content="Aspiring Java & Full Stack Developer. B.Tech CSBS 3rd Year · Narsapur, AP, India.">
+<meta name="twitter:image" content="https://aman09-ma.github.io/og-image.png">
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mohammad Aman",
+  "jobTitle": "Java & Full Stack Developer",
+  "email": "mohammadaman0149@gmail.com",
+  "telephone": "+916302381741",
+  "address": { "@type": "PostalAddress", "addressLocality": "Narsapur", "addressRegion": "Andhra Pradesh", "addressCountry": "IN" },
+  "url": "https://aman09-ma.github.io/",
+  "sameAs": ["https://github.com/Aman09-MA","https://www.linkedin.com/in/aman-mohammad098"]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- EmailJS SDK -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+  (function(){
+    // Replace 'YOUR_PUBLIC_KEY' with your EmailJS public key
+    emailjs.init('YOUR_PUBLIC_KEY');
+  })();
+</script>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --black:#000;--surface:#0d0d0d;--card:#111;--card2:#161616;
+    --border:rgba(255,255,255,0.07);--border-bright:rgba(255,255,255,0.14);
+    --yellow:#f5a800;--yellow-light:#ffc93c;--yellow-dim:rgba(245,168,0,0.12);
+    --cyan:#00e5ff;--cyan-dim:rgba(0,229,255,0.1);
+    --white:#fff;--text-primary:#f0f0f0;--text-secondary:#888;--text-muted:#444;
+    --font:'Space Grotesk',sans-serif;--mono:'Fira Code',monospace;
+  }
+  html{scroll-behavior:smooth;}
+  body{background:var(--black);color:var(--text-primary);font-family:var(--font);font-size:16px;line-height:1.7;overflow-x:hidden;}
+
+  /* NAV */
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(0,0,0,0.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,0.05);padding:0 2.5rem;display:flex;align-items:center;justify-content:space-between;height:62px;}
+  .nav-logo{font-family:var(--font);font-size:17px;font-weight:700;letter-spacing:-0.5px;}
+  .nav-logo .first{color:var(--yellow);}.nav-logo .last{color:var(--white);}
+  .nav-links{display:flex;gap:2.2rem;list-style:none;}
+  .nav-links a{color:var(--text-secondary);text-decoration:none;font-size:14px;font-weight:500;transition:color .2s;}
+  .nav-links a:hover{color:var(--white);}
+
+  /* HERO */
+  .hero{min-height:100vh;display:flex;align-items:center;padding:7rem 2.5rem 4rem;max-width:1100px;margin:0 auto;}
+  .hero-badge{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--yellow);border-radius:100px;padding:5px 16px;font-size:13px;font-weight:600;color:var(--yellow);margin-bottom:2rem;letter-spacing:.02em;}
+  .hero-badge::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--yellow);animation:blink 2s infinite;}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+  .hero-headline{font-size:clamp(2.6rem,5.5vw,4.4rem);font-weight:700;line-height:1.1;letter-spacing:-2px;color:var(--white);margin-bottom:1.4rem;}
+  .hero-headline .accent{color:var(--yellow);}.hero-headline .dot{color:var(--yellow);}
+  .hero-sub{font-size:1.1rem;color:var(--text-secondary);max-width:580px;margin-bottom:1.5rem;font-weight:400;}
+  .hero-meta{display:flex;align-items:center;gap:1.5rem;margin-bottom:2.5rem;flex-wrap:wrap;}
+  .hero-meta span{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--text-secondary);}
+  .hero-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+
+  .btn-yellow{display:inline-flex;align-items:center;gap:8px;background:var(--yellow);color:#000;font-weight:700;font-size:14px;padding:13px 26px;border-radius:8px;text-decoration:none;transition:background .2s,transform .15s;letter-spacing:.01em;}
+  .btn-yellow:hover{background:var(--yellow-light);transform:translateY(-2px);}
+  .btn-ghost-white,.btn-cyan,.btn-linkedin{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--white);font-size:14px;font-weight:600;padding:12px 22px;border:1.5px solid rgba(255,255,255,0.25);border-radius:8px;text-decoration:none;transition:border-color .18s,color .18s,background .18s,transform .15s;letter-spacing:.01em;}
+  .btn-ghost-white:hover,.btn-cyan:hover,.btn-linkedin:hover{border-color:var(--yellow);color:var(--yellow);background:rgba(245,168,0,0.07);transform:translateY(-2px);}
+
+  .divider{width:100%;height:1px;background:rgba(255,255,255,0.06);}
+  .section{padding:5rem 2.5rem;max-width:1100px;margin:0 auto;}
+  .s-label{font-family:var(--mono);font-size:11px;color:var(--yellow);letter-spacing:.2em;text-transform:uppercase;margin-bottom:.4rem;}
+  .s-title{font-size:clamp(1.7rem,2.8vw,2.2rem);font-weight:700;letter-spacing:-1px;color:var(--white);margin-bottom:2.5rem;}
+
+  /* ABOUT */
+  .about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.5rem;}
+  .a-card{background:var(--card);border:1px solid rgba(255,255,255,0.09);border-radius:14px;padding:1.75rem;position:relative;overflow:hidden;transition:border-color .2s,transform .2s;}
+  .a-card:hover{border-color:var(--yellow);transform:translateY(-2px);}
+  .a-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--yellow),transparent);border-radius:14px 14px 0 0;}
+  .a-card.career-card::before{background:linear-gradient(90deg,var(--cyan),transparent);}
+  .a-card.contact-card::before{background:linear-gradient(90deg,#00dc82,transparent);}
+  .a-card-head{display:flex;align-items:center;gap:10px;margin-bottom:1.1rem;}
+  .a-card-icon{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;}
+  .icon-yellow{background:rgba(245,168,0,0.12);border:1px solid rgba(245,168,0,0.25);}
+  .icon-cyan{background:rgba(0,229,255,0.10);border:1px solid rgba(0,229,255,0.22);}
+  .icon-green{background:rgba(0,220,130,0.10);border:1px solid rgba(0,220,130,0.22);}
+  .a-card h3{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--white);margin:0;}
+  .a-card p{font-size:15px;color:#aaa;line-height:1.85;}
+  .info-row{display:flex;align-items:center;padding:9px 0;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px;gap:10px;}
+  .info-row:last-child{border-bottom:none;}
+  .info-row .lbl{color:var(--text-muted);min-width:76px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;}
+  .info-row .val{color:var(--text-primary);font-weight:500;}
+  .info-row a{color:var(--cyan);text-decoration:none;font-weight:500;}
+  .info-row a:hover{color:var(--yellow);}
+
+  /* SKILLS */
+  .skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.25rem;}
+  .sk-card{background:var(--card);border:1.5px solid rgba(255,255,255,0.07);border-radius:14px;padding:1.5rem;position:relative;overflow:hidden;transition:border-color .2s,transform .2s,box-shadow .2s;}
+  .sk-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;border-radius:14px 14px 0 0;}
+  .sk-lang::before{background:linear-gradient(90deg,var(--yellow),transparent);}
+  .sk-front::before{background:linear-gradient(90deg,var(--cyan),transparent);}
+  .sk-back::before{background:linear-gradient(90deg,#00dc82,transparent);}
+  .sk-db::before{background:linear-gradient(90deg,#b06eff,transparent);}
+  .sk-tools::before{background:linear-gradient(90deg,#ff6b6b,transparent);}
+  .sk-concepts::before{background:linear-gradient(90deg,#ff9f43,transparent);}
+  .sk-lang:hover{border-color:var(--yellow);box-shadow:0 0 18px rgba(245,168,0,.18);transform:translateY(-2px);}
+  .sk-front:hover{border-color:var(--cyan);box-shadow:0 0 18px rgba(0,229,255,.15);transform:translateY(-2px);}
+  .sk-back:hover{border-color:#00dc82;box-shadow:0 0 18px rgba(0,220,130,.15);transform:translateY(-2px);}
+  .sk-db:hover{border-color:#b06eff;box-shadow:0 0 18px rgba(176,110,255,.15);transform:translateY(-2px);}
+  .sk-tools:hover{border-color:#ff6b6b;box-shadow:0 0 18px rgba(255,107,107,.15);transform:translateY(-2px);}
+  .sk-concepts:hover{border-color:#ff9f43;box-shadow:0 0 18px rgba(255,159,67,.15);transform:translateY(-2px);}
+  .sk-head{display:flex;align-items:center;gap:9px;margin-bottom:1.1rem;}
+  .sk-icon{font-size:18px;line-height:1;}
+  .sk-label{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;}
+  .sk-lang .sk-label{color:var(--yellow);}.sk-front .sk-label{color:var(--cyan);}.sk-back .sk-label{color:#00dc82;}
+  .sk-db .sk-label{color:#b06eff;}.sk-tools .sk-label{color:#ff6b6b;}.sk-concepts .sk-label{color:#ff9f43;}
+  .tags{display:flex;flex-wrap:wrap;gap:7px;}
+  .tag{font-family:var(--mono);font-size:12px;font-weight:500;padding:5px 12px;border-radius:100px;letter-spacing:.02em;}
+  .t-yellow{background:var(--yellow-dim);border:1px solid rgba(245,168,0,.3);color:var(--yellow);}
+  .t-cyan{background:var(--cyan-dim);border:1px solid rgba(0,229,255,.25);color:var(--cyan);}
+  .t-white{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:#ccc;}
+  .t-green{background:rgba(0,220,130,.08);border:1px solid rgba(0,220,130,.2);color:#00dc82;}
+  .t-purple{background:rgba(176,110,255,.08);border:1px solid rgba(176,110,255,.2);color:#b06eff;}
+  .t-coral{background:rgba(255,107,107,.08);border:1px solid rgba(255,107,107,.2);color:#ff6b6b;}
+  .t-orange{background:rgba(255,159,67,.08);border:1px solid rgba(255,159,67,.2);color:#ff9f43;}
+
+  /* PROJECTS */
+  .projects-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.5rem;}
+  .proj-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.75rem;transition:border-color .2s,transform .2s;display:flex;flex-direction:column;}
+  .proj-card:hover{border-color:var(--yellow);box-shadow:0 0 18px rgba(245,168,0,.15);transform:translateY(-4px);}
+  .proj-img{width:100%;height:140px;border-radius:10px;margin-bottom:1.25rem;display:flex;align-items:center;justify-content:center;font-size:60px;position:relative;overflow:hidden;}
+  .portfolio-bg{background:linear-gradient(135deg,#0a0a1a,#111133,#0d0d22);border:1px solid rgba(0,229,255,.15);}
+  .ecom-bg{background:linear-gradient(135deg,#0a1a0a,#112211,#0d1a0d);border:1px solid rgba(0,220,130,.15);}
+  .task-bg{background:linear-gradient(135deg,#1a0a00,#221100,#1a0d00);border:1px solid rgba(245,168,0,.15);}
+  .java-bg{background:linear-gradient(135deg,#1a0a0a,#221111,#1a0d0d);border:1px solid rgba(255,80,80,.15);}
+  .proj-svg{width:72px;height:72px;position:relative;z-index:1;}
+  .proj-title{font-size:16px;font-weight:700;color:var(--white);margin-bottom:.5rem;}
+  .proj-desc{font-size:13.5px;color:var(--text-secondary);line-height:1.65;margin-bottom:1.25rem;flex:1;}
+  .proj-stack{display:flex;flex-wrap:wrap;gap:6px;}
+
+  /* EDUCATION */
+  .edu-item{display:flex;gap:1.5rem;margin-bottom:1.75rem;position:relative;}
+  .edu-item::before{content:'';position:absolute;left:20px;top:44px;width:1px;height:calc(100% + 1.75rem);background:var(--border);}
+  .edu-item:last-child::before{display:none;}
+  .edu-dot{width:40px;height:40px;border-radius:50%;background:var(--yellow-dim);border:2px solid var(--yellow);display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0;margin-top:2px;}
+  .edu-body{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.5rem;flex:1;transition:border-color .2s;}
+  .edu-body:hover{border-color:rgba(245,168,0,.2);}
+  .edu-deg{font-size:16px;font-weight:600;color:var(--white);margin-bottom:3px;}
+  .edu-inst{font-size:13px;color:var(--yellow);margin-bottom:3px;}
+  .edu-meta{font-size:12px;color:var(--text-muted);font-family:var(--mono);}
+
+  /* SOFT & INTERESTS */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:4rem;}
+  .soft-wrap{display:flex;flex-wrap:wrap;gap:10px;}
+  .soft-pill{background:var(--card);border:1px solid var(--border);border-radius:100px;padding:10px 20px;font-size:14px;color:var(--text-primary);font-weight:500;display:flex;align-items:center;gap:8px;transition:border-color .2s,color .2s;}
+  .soft-pill:hover{border-color:var(--yellow);color:var(--yellow);}
+  .soft-pill .dot{width:6px;height:6px;border-radius:50%;background:var(--yellow);flex-shrink:0;}
+  .int-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .int-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.25rem;text-align:center;transition:border-color .2s,transform .2s;}
+  .int-card:hover{border-color:var(--cyan);transform:translateY(-2px);}
+  .int-icon{font-size:26px;margin-bottom:8px;}
+  .int-label{font-size:12px;color:var(--text-secondary);font-weight:500;}
+
+  /* CONTACT CARDS */
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.25rem;margin-bottom:3rem;}
+  .c-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.5rem;display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s;}
+  .c-card:hover{border-color:var(--yellow);box-shadow:0 0 16px rgba(245,168,0,.15);transform:translateY(-3px);}
+  .c-icon{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
+  .ci-email{background:var(--yellow-dim);}.ci-phone{background:var(--cyan-dim);}
+  .ci-github{background:rgba(255,255,255,0.06);}.ci-linkedin{background:rgba(0,119,181,0.15);}
+  .c-lbl{font-size:11px;color:var(--text-muted);font-family:var(--mono);margin-bottom:2px;}
+  .c-val{font-size:13.5px;color:var(--text-primary);font-weight:500;}
+
+  /* CONTACT FORM */
+  .contact-form-wrap{background:var(--card);border:1px solid rgba(255,255,255,0.09);border-radius:16px;padding:2rem 2rem;position:relative;overflow:hidden;}
+  .contact-form-wrap::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--yellow),var(--cyan),transparent);}
+  .contact-form-wrap h3{font-size:18px;font-weight:700;color:var(--white);margin-bottom:1.5rem;display:flex;align-items:center;gap:10px;}
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;}
+  .form-group{display:flex;flex-direction:column;gap:6px;}
+  .form-group.full{grid-column:1/-1;}
+  .form-group label{font-size:12px;font-family:var(--mono);color:var(--text-muted);letter-spacing:.08em;text-transform:uppercase;}
+  .form-group input,.form-group textarea,.form-group select{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:12px 14px;color:var(--text-primary);font-family:var(--font);font-size:14px;outline:none;transition:border-color .2s,background .2s;resize:vertical;}
+  .form-group input:focus,.form-group textarea:focus{border-color:var(--yellow);background:rgba(245,168,0,0.04);}
+  .form-group input::placeholder,.form-group textarea::placeholder{color:var(--text-muted);}
+  .btn-send{display:inline-flex;align-items:center;gap:8px;background:var(--yellow);color:#000;font-weight:700;font-size:14px;padding:13px 28px;border-radius:8px;border:none;cursor:pointer;transition:background .2s,transform .15s;font-family:var(--font);letter-spacing:.01em;}
+  .btn-send:hover{background:var(--yellow-light);transform:translateY(-2px);}
+  .btn-send:disabled{opacity:.6;cursor:not-allowed;transform:none;}
+  .form-status{margin-top:1rem;padding:12px 16px;border-radius:8px;font-size:14px;font-weight:500;display:none;}
+  .form-status.success{background:rgba(0,220,130,.1);border:1px solid rgba(0,220,130,.3);color:#00dc82;}
+  .form-status.error{background:rgba(255,80,80,.1);border:1px solid rgba(255,80,80,.3);color:#ff5050;}
+
+  /* FOOTER */
+  footer{border-top:1px solid var(--border);padding:2rem 2.5rem;text-align:center;}
+  footer p{font-size:13px;color:var(--text-muted);font-family:var(--mono);}
+  footer .heart{color:var(--yellow);}
+
+  @media(max-width:768px){
+    .about-grid{grid-template-columns:1fr;}
+    .two-col{grid-template-columns:1fr;gap:3rem;}
+    .nav-links{display:none;}
+    .a-card.tall{grid-row:unset;}
+    .form-grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo"><span class="first">Mohammad </span><span class="last">Aman</span></div>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div id="hero" style="min-height:100vh;display:flex;align-items:center;padding:7rem 2.5rem 4rem;max-width:1100px;margin:0 auto;">
+  <div style="width:100%;">
+    <div class="hero-badge">Open to internships &amp; opportunities</div>
+    <h1 class="hero-headline">Hi, I'm <span class="accent">Mohammad Aman</span><span class="dot">.</span></h1>
+    <p class="hero-sub">Aspiring Java &amp; Full Stack Developer passionate about learning new technologies and building real-world applications.</p>
+    <div class="hero-meta">
+      <span>📍 Narsapur, Andhra Pradesh, India</span>
+      <span>🎓 B.Tech 3rd Year · CSBS</span>
+    </div>
+    <div class="hero-actions">
+      <a href="#projects" class="btn-yellow">View Projects →</a>
+      <a href="#contact" class="btn-ghost-white">Get in touch</a>
+      <a href="https://github.com/Aman09-MA" target="_blank" class="btn-cyan">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+        GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/aman-mohammad098" target="_blank" class="btn-linkedin">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="s-label">// about</div>
+  <h2 class="s-title">About Me</h2>
+  <div class="about-grid">
+    <div style="display:flex;flex-direction:column;gap:1.25rem;">
+      <div class="a-card">
+        <div class="a-card-head"><div class="a-card-icon icon-yellow">👨‍💻</div><h3>My Story</h3></div>
+        <p>I am a B.Tech 3rd Year student pursuing Computer Science and Business Systems (CSBS). I have a strong interest in software development and enjoy exploring modern AI tools and web technologies. I am passionate about learning, building real-world projects, and continuously improving my technical skills to become a successful Full Stack Developer.</p>
+      </div>
+      <div class="a-card career-card">
+        <div class="a-card-head"><div class="a-card-icon icon-cyan">🎯</div><h3>Career Objective</h3></div>
+        <p>To secure a challenging software development role where I can apply my Java and Full Stack development skills, continuously learn new technologies, and contribute to innovative projects while growing as a professional developer.</p>
+      </div>
+    </div>
+    <div class="a-card contact-card" style="align-self:start;">
+      <div class="a-card-head"><div class="a-card-icon icon-green">📋</div><h3>Contact Info</h3></div>
+      <div class="info-row"><span>📧</span><span class="lbl">Email</span><a href="mailto:mohammadaman0149@gmail.com">mohammadaman0149@gmail.com</a></div>
+      <div class="info-row"><span>📱</span><span class="lbl">Phone</span><span class="val">+91 6302381741</span></div>
+      <div class="info-row"><span>📍</span><span class="lbl">Location</span><span class="val">Narsapur, AP</span></div>
+      <div class="info-row"><span>🐙</span><span class="lbl">GitHub</span><a href="https://github.com/Aman09-MA" target="_blank">Aman09-MA ↗</a></div>
+      <div class="info-row"><span>💼</span><span class="lbl">LinkedIn</span><a href="https://www.linkedin.com/in/aman-mohammad098" target="_blank">aman-mohammad098 ↗</a></div>
+      <div class="info-row"><span>🟢</span><span class="lbl">Status</span><span class="val" style="color:var(--yellow);font-weight:700;font-size:13px;">Open to Opportunities</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="s-label">// skills</div>
+  <h2 class="s-title">Skills &amp; Technologies</h2>
+  <div class="skills-grid">
+    <div class="sk-card sk-lang"><div class="sk-head"><span class="sk-icon">☕</span><span class="sk-label">Languages</span></div><div class="tags"><span class="tag t-yellow">Java</span><span class="tag t-yellow">JavaScript</span><span class="tag t-yellow">HTML5</span><span class="tag t-yellow">CSS3</span><span class="tag t-yellow">SQL</span></div></div>
+    <div class="sk-card sk-front"><div class="sk-head"><span class="sk-icon">🖥️</span><span class="sk-label">Frontend</span></div><div class="tags"><span class="tag t-cyan">React.js</span><span class="tag t-cyan">Tailwind CSS</span><span class="tag t-cyan">Bootstrap</span><span class="tag t-cyan">Responsive Design</span></div></div>
+    <div class="sk-card sk-back"><div class="sk-head"><span class="sk-icon">⚙️</span><span class="sk-label">Backend</span></div><div class="tags"><span class="tag t-green">Node.js</span><span class="tag t-green">Spring Boot</span><span class="tag t-green">REST APIs</span><span class="tag t-green">Express.js</span></div></div>
+    <div class="sk-card sk-db"><div class="sk-head"><span class="sk-icon">🗄️</span><span class="sk-label">Database</span></div><div class="tags"><span class="tag t-purple">MySQL</span><span class="tag t-purple">MongoDB</span><span class="tag t-purple">JDBC</span></div></div>
+    <div class="sk-card sk-tools"><div class="sk-head"><span class="sk-icon">🛠️</span><span class="sk-label">Tools &amp; Platforms</span></div><div class="tags"><span class="tag t-coral">Git</span><span class="tag t-coral">GitHub</span><span class="tag t-coral">VS Code</span><span class="tag t-coral">IntelliJ IDEA</span><span class="tag t-coral">Postman</span></div></div>
+    <div class="sk-card sk-concepts"><div class="sk-head"><span class="sk-icon">💡</span><span class="sk-label">Concepts</span></div><div class="tags"><span class="tag t-orange">OOP</span><span class="tag t-orange">DSA</span><span class="tag t-orange">SDLC</span><span class="tag t-orange">Agile</span><span class="tag t-orange">SEO Basics</span></div></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="s-label">// projects</div>
+  <h2 class="s-title">Projects</h2>
+  <div class="projects-grid">
+    <div class="proj-card">
+      <div class="proj-img portfolio-bg">
+        <svg class="proj-svg" viewBox="0 0 72 72" fill="none"><rect x="8" y="14" width="56" height="44" rx="5" fill="rgba(0,229,255,0.08)" stroke="rgba(0,229,255,0.4)" stroke-width="1.5"/><rect x="8" y="14" width="56" height="11" rx="5" fill="rgba(0,229,255,0.15)" stroke="rgba(0,229,255,0.4)" stroke-width="1.5"/><circle cx="17" cy="20" r="2.2" fill="rgba(255,80,80,0.7)"/><circle cx="24" cy="20" r="2.2" fill="rgba(255,200,0,0.7)"/><circle cx="31" cy="20" r="2.2" fill="rgba(0,220,130,0.7)"/><rect x="36" y="17" width="22" height="5" rx="2.5" fill="rgba(255,255,255,0.08)"/><rect x="14" y="32" width="20" height="2.5" rx="1.2" fill="rgba(0,229,255,0.5)"/><rect x="14" y="37" width="30" height="2.5" rx="1.2" fill="rgba(245,168,0,0.5)"/><rect x="14" y="42" width="16" height="2.5" rx="1.2" fill="rgba(0,229,255,0.3)"/><rect x="14" y="47" width="24" height="2.5" rx="1.2" fill="rgba(245,168,0,0.3)"/></svg>
+      </div>
+      <div class="proj-title">Personal Portfolio Website</div>
+      <p class="proj-desc">A responsive, SEO-friendly portfolio showcasing skills, projects, and resume with interactive sections and a modern dark UI design.</p>
+      <div class="proj-stack"><span class="tag t-cyan">React.js</span><span class="tag t-yellow">Tailwind CSS</span><span class="tag t-white">GitHub Pages</span></div>
+    </div>
+    <div class="proj-card">
+      <div class="proj-img ecom-bg">
+        <svg class="proj-svg" viewBox="0 0 72 72" fill="none"><path d="M18 28h36l-4 26H22L18 28Z" fill="rgba(0,220,130,0.12)" stroke="rgba(0,220,130,0.45)" stroke-width="1.5" stroke-linejoin="round"/><path d="M27 28c0-5 2.5-10 9-10s9 5 9 10" stroke="rgba(0,220,130,0.55)" stroke-width="2" stroke-linecap="round" fill="none"/><line x1="22" y1="38" x2="50" y2="38" stroke="rgba(0,220,130,0.2)" stroke-width="1" stroke-dasharray="3 2"/><line x1="22" y1="46" x2="50" y2="46" stroke="rgba(0,220,130,0.2)" stroke-width="1" stroke-dasharray="3 2"/><rect x="43" y="14" width="16" height="10" rx="3" fill="rgba(245,168,0,0.2)" stroke="rgba(245,168,0,0.45)" stroke-width="1"/><text x="22" y="53" font-size="8" fill="rgba(245,168,0,0.7)" font-family="sans-serif">★★★★★</text></svg>
+      </div>
+      <div class="proj-title">E-Commerce Web App</div>
+      <p class="proj-desc">Full stack e-commerce app with product listings, cart, user authentication, and an admin dashboard for managing orders and inventory.</p>
+      <div class="proj-stack"><span class="tag t-yellow">Java</span><span class="tag t-green">Spring Boot</span><span class="tag t-white">MySQL</span><span class="tag t-cyan">React.js</span></div>
+    </div>
+    <div class="proj-card">
+      <div class="proj-img task-bg">
+        <svg class="proj-svg" viewBox="0 0 72 72" fill="none"><rect x="14" y="18" width="44" height="40" rx="5" fill="rgba(245,168,0,0.07)" stroke="rgba(245,168,0,0.35)" stroke-width="1.5"/><rect x="26" y="14" width="20" height="8" rx="4" fill="rgba(245,168,0,0.15)" stroke="rgba(245,168,0,0.4)" stroke-width="1.5"/><circle cx="22" cy="31" r="4" fill="rgba(0,220,130,0.15)" stroke="rgba(0,220,130,0.5)" stroke-width="1.2"/><polyline points="20,31 22,33 25,29" stroke="rgba(0,220,130,0.9)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="29" y="29" width="22" height="2" rx="1" fill="rgba(255,255,255,0.12)"/><circle cx="22" cy="41" r="4" fill="rgba(0,220,130,0.15)" stroke="rgba(0,220,130,0.5)" stroke-width="1.2"/><polyline points="20,41 22,43 25,39" stroke="rgba(0,220,130,0.9)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="29" y="39" width="18" height="2" rx="1" fill="rgba(255,255,255,0.12)"/><circle cx="22" cy="51" r="4" fill="rgba(245,168,0,0.1)" stroke="rgba(245,168,0,0.4)" stroke-width="1.2"/><rect x="29" y="49" width="26" height="2" rx="1" fill="rgba(255,255,255,0.08)"/></svg>
+      </div>
+      <div class="proj-title">Task Management System</div>
+      <p class="proj-desc">A collaborative task manager with real-time updates, priority tagging, deadline tracking, and team assignment features via REST API.</p>
+      <div class="proj-stack"><span class="tag t-green">Node.js</span><span class="tag t-white">MongoDB</span><span class="tag t-yellow">JavaScript</span><span class="tag t-cyan">REST API</span></div>
+    </div>
+    <div class="proj-card">
+      <div class="proj-img java-bg">
+        <svg class="proj-svg" viewBox="0 0 72 72" fill="none"><rect x="10" y="16" width="52" height="40" rx="5" fill="rgba(255,80,80,0.06)" stroke="rgba(255,80,80,0.3)" stroke-width="1.5"/><rect x="10" y="16" width="52" height="11" rx="5" fill="rgba(255,80,80,0.1)" stroke="rgba(255,80,80,0.3)" stroke-width="1.5"/><circle cx="19" cy="22" r="2.2" fill="rgba(255,80,80,0.6)"/><circle cx="26" cy="22" r="2.2" fill="rgba(245,168,0,0.6)"/><circle cx="33" cy="22" r="2.2" fill="rgba(0,220,130,0.6)"/><text x="15" y="37" font-size="6" fill="rgba(0,220,130,0.8)" font-family="monospace">$ java Main.java</text><text x="15" y="45" font-size="6" fill="rgba(255,80,80,0.6)" font-family="monospace">public class Main {</text><text x="15" y="52" font-size="6" fill="rgba(245,168,0,0.5)" font-family="monospace">  void run() { ... }</text><rect x="15" y="55" width="5" height="5" rx="1" fill="rgba(0,229,255,0.7)"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></rect></svg>
+      </div>
+      <div class="proj-title">Java Console Application</div>
+      <p class="proj-desc">Object-oriented Java application demonstrating core OOP principles, DSA implementations, and clean architecture for problem-solving.</p>
+      <div class="proj-stack"><span class="tag t-yellow">Java</span><span class="tag t-white">OOP</span><span class="tag t-cyan">DSA</span><span class="tag t-white">JDBC</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+  <div class="s-label">// education</div>
+  <h2 class="s-title">Education</h2>
+  <div class="edu-item"><div class="edu-dot">🎓</div><div class="edu-body"><div class="edu-deg">B.Tech — Computer Science &amp; Business Systems (CSBS)</div><div class="edu-inst">Currently Pursuing · 3rd Year</div><div class="edu-meta">2022 – 2026 · Andhra Pradesh, India</div></div></div>
+  <div class="edu-item"><div class="edu-dot">📘</div><div class="edu-body"><div class="edu-deg">Intermediate (MPC)</div><div class="edu-inst">Board of Intermediate Education, Andhra Pradesh</div><div class="edu-meta">2020 – 2022</div></div></div>
+  <div class="edu-item"><div class="edu-dot">📗</div><div class="edu-body"><div class="edu-deg">SSC — Class X</div><div class="edu-inst">Board of Secondary Education, Andhra Pradesh</div><div class="edu-meta">Completed · 2020</div></div></div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SOFT SKILLS & INTERESTS -->
+<section class="section">
+  <div class="two-col">
+    <div>
+      <div class="s-label">// how i work</div>
+      <h2 class="s-title" style="margin-bottom:1.5rem;">Soft Skills</h2>
+      <div class="soft-wrap">
+        <div class="soft-pill"><div class="dot"></div>Problem Solving</div>
+        <div class="soft-pill"><div class="dot"></div>Quick Learner</div>
+        <div class="soft-pill"><div class="dot"></div>Teamwork</div>
+        <div class="soft-pill"><div class="dot"></div>Adaptability</div>
+        <div class="soft-pill"><div class="dot"></div>Continuous Learning</div>
+      </div>
+    </div>
+    <div>
+      <div class="s-label">// what excites me</div>
+      <h2 class="s-title" style="margin-bottom:1.5rem;">Interests</h2>
+      <div class="int-grid">
+        <div class="int-card"><div class="int-icon">💻</div><div class="int-label">Software Dev</div></div>
+        <div class="int-card"><div class="int-icon">🧩</div><div class="int-label">Full Stack</div></div>
+        <div class="int-card"><div class="int-icon">🤖</div><div class="int-label">AI Tools</div></div>
+        <div class="int-card"><div class="int-icon">🌐</div><div class="int-label">Web Tech</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="s-label">// contact</div>
+  <h2 class="s-title">Get in Touch</h2>
+
+  <!-- Contact Cards -->
+  <div class="contact-grid">
+    <a href="mailto:mohammadaman0149@gmail.com" class="c-card">
+      <div class="c-icon ci-email">📧</div>
+      <div><div class="c-lbl">Email</div><div class="c-val">mohammadaman0149@gmail.com</div></div>
+    </a>
+    <a href="tel:+916302381741" class="c-card">
+      <div class="c-icon ci-phone">📱</div>
+      <div><div class="c-lbl">Phone</div><div class="c-val">+91 6302381741</div></div>
+    </a>
+    <a href="https://github.com/Aman09-MA" target="_blank" class="c-card">
+      <div class="c-icon ci-github"><svg width="22" height="22" viewBox="0 0 24 24" fill="#f0f0f0"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></div>
+      <div><div class="c-lbl">GitHub</div><div class="c-val">github.com/Aman09-MA</div></div>
+    </a>
+    <a href="https://www.linkedin.com/in/aman-mohammad098" target="_blank" class="c-card">
+      <div class="c-icon ci-linkedin"><svg width="22" height="22" viewBox="0 0 24 24" fill="#0077b5"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></div>
+      <div><div class="c-lbl">LinkedIn</div><div class="c-val">aman-mohammad098</div></div>
+    </a>
+  </div>
+
+  <!-- Contact Form -->
+  <div class="contact-form-wrap">
+    <h3>✉️ Send Me a Message</h3>
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="cf-name">Your Name</label>
+        <input type="text" id="cf-name" placeholder="e.g. Rahul Sharma" required>
+      </div>
+      <div class="form-group">
+        <label for="cf-email">Your Email</label>
+        <input type="email" id="cf-email" placeholder="you@example.com" required>
+      </div>
+      <div class="form-group">
+        <label for="cf-subject">Subject</label>
+        <input type="text" id="cf-subject" placeholder="Internship Opportunity / Collaboration">
+      </div>
+      <div class="form-group">
+        <label for="cf-type">Type</label>
+        <select id="cf-type" style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:12px 14px;color:var(--text-primary);font-family:var(--font);font-size:14px;outline:none;">
+          <option value="internship" style="background:#111">Internship Inquiry</option>
+          <option value="project" style="background:#111">Project Collaboration</option>
+          <option value="freelance" style="background:#111">Freelance Work</option>
+          <option value="other" style="background:#111">Other</option>
+        </select>
+      </div>
+      <div class="form-group full">
+        <label for="cf-msg">Message</label>
+        <textarea id="cf-msg" rows="5" placeholder="Tell me about the opportunity or how I can help you..." required></textarea>
+      </div>
+    </div>
+    <button class="btn-send" id="cf-submit" onclick="sendEmail()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      Send Message
+    </button>
+    <div id="cf-status" class="form-status"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Built with <span class="heart">♥</span> by Mohammad Aman · 2025</p>
+</footer>
+
+<script>
+function sendEmail() {
+  var name    = document.getElementById('cf-name').value.trim();
+  var email   = document.getElementById('cf-email').value.trim();
+  var subject = document.getElementById('cf-subject').value.trim();
+  var type    = document.getElementById('cf-type').value;
+  var msg     = document.getElementById('cf-msg').value.trim();
+  var status  = document.getElementById('cf-status');
+  var btn     = document.getElementById('cf-submit');
+
+  if (!name || !email || !msg) {
+    status.textContent = '⚠️ Please fill in your name, email, and message.';
+    status.className = 'form-status error';
+    status.style.display = 'block';
+    return;
+  }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    status.textContent = '⚠️ Please enter a valid email address.';
+    status.className = 'form-status error';
+    status.style.display = 'block';
+    return;
+  }
+
+  btn.disabled = true;
+  btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Sending…';
+
+  // ── EmailJS send ──
+  // Replace 'YOUR_SERVICE_ID' and 'YOUR_TEMPLATE_ID' with your EmailJS values
+  emailjs.send('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', {
+    from_name:    name,
+    from_email:   email,
+    subject:      subject || 'Portfolio Contact',
+    message_type: type,
+    message:      msg,
+    to_email:     'mohammadaman0149@gmail.com'
+  })
+  .then(function() {
+    status.textContent = '✅ Message sent successfully! I\'ll get back to you soon.';
+    status.className = 'form-status success';
+    status.style.display = 'block';
+    document.getElementById('cf-name').value = '';
+    document.getElementById('cf-email').value = '';
+    document.getElementById('cf-subject').value = '';
+    document.getElementById('cf-msg').value = '';
+    btn.disabled = false;
+    btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Send Message';
+  }, function(err) {
+    status.textContent = '❌ Failed to send. Please email me directly at mohammadaman0149@gmail.com';
+    status.className = 'form-status error';
+    status.style.display = 'block';
+    btn.disabled = false;
+    btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Retry';
+  });
+}
+</script>
+
+</body>
+</html>
